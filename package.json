@@ -1,0 +1,16 @@
+{
+  "name": "aira-ai",
+  "version": "1.0.0",
+  "description": "Aira - Your AI Companion",
+  "scripts": {
+    "build": "npm install --prefix server && npm install --prefix client && npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "dev:client": "cd client && npm run dev",
+    "dev:server": "cd server && node server.js",
+    "dev": "start cmd /c \"npm run dev:server\" && npm run dev:client",
+    "install:all": "cd client && npm install && cd ../server && npm install"
+  },
+  "keywords": ["ai", "companion", "chatbot", "hinglish"],
+  "author": "",
+  "license": "ISC"
+}
